@@ -1,0 +1,13 @@
+{
+    "root": {
+        "folder1": {
+            "file1": "10 KB",
+            "file2": "20 KB"
+        },
+        "folder2": {
+            "subfolder": {
+                "file3": "30 KB"
+            }
+        }
+    }
+}

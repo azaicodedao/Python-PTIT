@@ -1,0 +1,33 @@
+
+from math import*
+class Point:
+    def __init__(self,x,y):
+        self.x = x
+        self.y = y
+    def distance(self,p2):
+        return sqrt(pow(p2.x-self.x,2)+pow(p2.y-self.y,2))
+class Triangle:
+    def __init__(self,a,b,c):
+        self.a = a
+        self.b = b
+        self.c = c
+    def perimeter(self):
+        x1 = self.a.distance(self.b)
+        x2 = self.b.distance(self.c)
+        x3 = self.a.distance(self.c)
+        p = x1+x2+x3
+        if x1 + x2 <= x3 or x1 +x3 <= x2 or x2 + x3 <= x1:
+            print("INVALID")
+        else:
+            print(f"{p:.3f}")
+a = []
+t = int(input())
+for x in range(t):
+    a += [float(i) for i in input().split()]
+i = 0
+for index in range(t):
+    triangle = Triangle(Point(a[i], a[i+1]), Point(a[i+2], a[i+3]), Point(a[i+4], a[i+5]))
+    triangle.perimeter()
+    i += 6
+
+

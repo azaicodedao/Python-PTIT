@@ -1,0 +1,1 @@
+{"name":"Local: PY040314","url":"c:\\Users\\LENOVO\\OneDrive\\Desktop\\OOP_Python\\Python_PTIT\\PY040314.py","tests":[{"id":1764601938640,"input":"2\n(a + (b *c) ) + (d/e)\n( ( () ) ( () ) )","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\LENOVO\\OneDrive\\Desktop\\OOP_Python\\Python_PTIT\\PY040314.py","group":"local","local":true}

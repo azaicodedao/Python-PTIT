@@ -1,0 +1,37 @@
+{
+    "products": [
+        {
+            "id": "P001",
+            "name": "iPhone 14",
+            "stock": 50
+        },
+        {
+            "id": "P002",
+            "name": "Samsung S23",
+            "stock": 30
+        },
+        {
+            "id": "P003",
+            "name": "Xiaomi Redmi 12",
+            "stock": 100
+        }
+    ],
+    "sales": [
+        {
+            "product_id": "P001",
+            "quantity": 5
+        },
+        {
+            "product_id": "P003",
+            "quantity": 12
+        },
+        {
+            "product_id": "P002",
+            "quantity": 3
+        },
+        {
+            "product_id": "P001",
+            "quantity": 2
+        }
+    ]
+}
